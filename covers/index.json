@@ -1,7 +1,7 @@
 {
   "hinweis": "Poster von TMDb (themoviedb.org). Dieses Projekt ist privat und wird nicht von TMDb unterstuetzt oder zertifiziert.",
-  "stand": "2026-11-23",
-  "anzahl": 900,
+  "stand": "2026-11-30",
+  "anzahl": 905,
   "cover": {
     "film-inception": {
       "datei": "covers/film-inception.jpg",
@@ -18,10 +18,14 @@
       "art": "film",
       "titel": "Avengers: Endgame",
       "tmdb_id": 299534,
-      "poster_path": "/ibO8Pj0aA1nwj3Q9FMpMcYZkdCA.jpg",
-      "gefunden_ueber": "Titelsuche",
-      "bytes": 74867,
-      "geholt_am": "2026-09-22"
+      "poster_path": "/kXsysJ7PcKL64YcnEm5bQJhuwDt.jpg",
+      "gefunden_ueber": "tmdb_id",
+      "tmdb_titel": "Avengers: Endgame",
+      "tmdb_jahr": 2019,
+      "erwartet_titel": "Avengers: Endgame",
+      "erwartet_jahr": 2019,
+      "bytes": 76968,
+      "geholt_am": "2026-11-30"
     },
     "tt15239678": {
       "datei": "covers/tt15239678.jpg",
@@ -706,10 +710,14 @@
       "art": "serie",
       "titel": "Maxton Hall – Die Welt zwischen uns",
       "tmdb_id": 250670,
-      "poster_path": "/mHmuHBEKJ8muABCzhAUd8g3WHVK.jpg",
-      "gefunden_ueber": "Titelsuche",
-      "bytes": 60831,
-      "geholt_am": "2026-09-22"
+      "poster_path": "/h1X7VtPppkZpx7eLeyyHpacaDo8.jpg",
+      "gefunden_ueber": "tmdb_id",
+      "tmdb_titel": "Maxton Hall – Die Welt zwischen uns",
+      "tmdb_jahr": 2024,
+      "erwartet_titel": "Maxton Hall – Die Welt zwischen uns",
+      "erwartet_jahr": 2024,
+      "bytes": 57566,
+      "geholt_am": "2026-11-30"
     },
     "serie-kleo": {
       "datei": "covers/serie-kleo.jpg",
@@ -4040,14 +4048,14 @@
       "art": "film",
       "titel": "Guardians of the Galaxy",
       "tmdb_id": 118340,
-      "poster_path": "/9pbW0r2YIkyWCOieSAUPrmS9cDp.jpg",
+      "poster_path": "/lb7orbQVX3tKY5elSpG7PJj64Ah.jpg",
       "gefunden_ueber": "tmdb_id",
       "tmdb_titel": "Guardians of the Galaxy",
       "tmdb_jahr": 2014,
       "erwartet_titel": "Guardians of the Galaxy",
       "erwartet_jahr": 2014,
-      "bytes": 71644,
-      "geholt_am": "2026-10-21"
+      "bytes": 64863,
+      "geholt_am": "2026-11-30"
     },
     "tt2713180": {
       "datei": "covers/tt2713180.jpg",
@@ -4866,14 +4874,14 @@
       "art": "film",
       "titel": "Three Billboards Outside Ebbing, Missouri",
       "tmdb_id": 359940,
-      "poster_path": "/AcqCkyw9ZE49DqyTIrVQjIuTxnW.jpg",
+      "poster_path": "/hcFPyJtfjJUmJqyfLzoZCIKOONI.jpg",
       "gefunden_ueber": "tmdb_id",
       "tmdb_titel": "Three Billboards Outside Ebbing, Missouri",
       "tmdb_jahr": 2017,
       "erwartet_titel": "Three Billboards Outside Ebbing, Missouri",
       "erwartet_jahr": 2017,
-      "bytes": 48425,
-      "geholt_am": "2026-10-21"
+      "bytes": 57222,
+      "geholt_am": "2026-11-30"
     },
     "tt0451279": {
       "datei": "covers/tt0451279.jpg",
@@ -4936,14 +4944,14 @@
       "art": "film",
       "titel": "Avengers: Infinity War",
       "tmdb_id": 299536,
-      "poster_path": "/2hj7diAFcApL2YfWwjiYCuRI4WW.jpg",
+      "poster_path": "/lJGZlz0lGzd8nuplkkiLXG9yCbr.jpg",
       "gefunden_ueber": "tmdb_id",
       "tmdb_titel": "Avengers: Infinity War",
       "tmdb_jahr": 2018,
       "erwartet_titel": "Avengers: Infinity War",
       "erwartet_jahr": 2018,
-      "bytes": 82733,
-      "geholt_am": "2026-10-21"
+      "bytes": 77259,
+      "geholt_am": "2026-11-30"
     },
     "tt1825683": {
       "datei": "covers/tt1825683.jpg",
@@ -7190,14 +7198,14 @@
       "art": "film",
       "titel": "Twisters",
       "tmdb_id": 718821,
-      "poster_path": "/cSy0i9rcE4qRSe6da6MjC0u4B7j.jpg",
+      "poster_path": "/gxZKQKcw9skg7b6Hxs3sQDEVPq9.jpg",
       "gefunden_ueber": "tmdb_id",
       "tmdb_titel": "Twisters",
       "tmdb_jahr": 2024,
       "erwartet_titel": "Twisters",
       "erwartet_jahr": 2024,
-      "bytes": 47451,
-      "geholt_am": "2026-10-21"
+      "bytes": 55687,
+      "geholt_am": "2026-11-30"
     },
     "tt10548174": {
       "datei": "covers/tt10548174.jpg",
@@ -11655,15 +11663,15 @@
       "datei": "covers/serie-stilles-wasser.jpg",
       "art": "serie",
       "titel": "Stilles Wasser",
-      "tmdb_id": 305591,
-      "poster_path": "/aKm9xudRfUnjB1btPTgikaLpJZ1.jpg",
-      "gefunden_ueber": "Titelsuche",
-      "tmdb_titel": "Still Waters",
-      "tmdb_jahr": 2025,
+      "tmdb_id": 111834,
+      "poster_path": "/gkwzlZovX5Q5VjnEcjcSIXG6aRz.jpg",
+      "gefunden_ueber": "tmdb_id",
+      "tmdb_titel": "Stilles Wasser",
+      "tmdb_jahr": 2020,
       "erwartet_titel": "Stilles Wasser",
-      "erwartet_jahr": null,
-      "bytes": 41011,
-      "geholt_am": "2026-10-21"
+      "erwartet_jahr": 2020,
+      "bytes": 54525,
+      "geholt_am": "2026-11-30"
     },
     "serie-loewenzaehnchen": {
       "datei": "covers/serie-loewenzaehnchen.jpg",
@@ -11964,14 +11972,14 @@
       "art": "film",
       "titel": "Jumanji",
       "tmdb_id": 8844,
-      "poster_path": "/l87SrnqOaPSecHBWZrWHHYVusZQ.jpg",
+      "poster_path": "/k3jzNw8McxnE3VNOjNq6dSzc4os.jpg",
       "gefunden_ueber": "tmdb_id",
       "tmdb_titel": "Jumanji",
       "tmdb_jahr": 1995,
       "erwartet_titel": "Jumanji",
       "erwartet_jahr": 1995,
-      "bytes": 84783,
-      "geholt_am": "2026-11-23"
+      "bytes": 106869,
+      "geholt_am": "2026-11-30"
     },
     "tmp:ein-hund-namens-beethoven-1992": {
       "datei": "covers/tmp_ein-hund-namens-beethoven-1992.jpg",
@@ -12126,6 +12134,76 @@
       "erwartet_jahr": 1994,
       "bytes": 63639,
       "geholt_am": "2026-11-23"
+    },
+    "tmp:pettersson-und-findus-kleiner-quaelgeist-grosse-freundschaft-2014": {
+      "datei": "covers/tmp_pettersson-und-findus-kleiner-quaelgeist-grosse-freundschaft-2014.jpg",
+      "art": "film",
+      "titel": "Pettersson und Findus – Kleiner Quälgeist, große Freundschaft",
+      "tmdb_id": 262682,
+      "poster_path": "/1Me6vIDnJNdK0QFIJpOHuNx2B33.jpg",
+      "gefunden_ueber": "tmdb_id",
+      "tmdb_titel": "Pettersson und Findus - Kleiner Quälgeist, große Freundschaft",
+      "tmdb_jahr": 2014,
+      "erwartet_titel": "Pettersson und Findus – Kleiner Quälgeist, große Freundschaft",
+      "erwartet_jahr": 2014,
+      "bytes": 79890,
+      "geholt_am": "2026-11-30"
+    },
+    "tmp:conni-geheimnis-um-kater-mau-2016": {
+      "datei": "covers/tmp_conni-geheimnis-um-kater-mau-2016.jpg",
+      "art": "film",
+      "titel": "Meine Freundin Conni – Geheimnis um Kater Mau",
+      "tmdb_id": 710212,
+      "poster_path": "/cieAveRafqRclguSkhZU85MPeEi.jpg",
+      "gefunden_ueber": "tmdb_id",
+      "tmdb_titel": "Meine Freundin Conni - Geheimnis um Kater Mau",
+      "tmdb_jahr": 2020,
+      "erwartet_titel": "Meine Freundin Conni – Geheimnis um Kater Mau",
+      "erwartet_jahr": 2020,
+      "bytes": 66443,
+      "geholt_am": "2026-11-30"
+    },
+    "serie-bobo-siebenschlaefer": {
+      "datei": "covers/serie-bobo-siebenschlaefer.jpg",
+      "art": "serie",
+      "titel": "Bobo Siebenschläfer",
+      "tmdb_id": 69389,
+      "poster_path": "/67IWX8vXTSTCOvHFWarxYM3vlNf.jpg",
+      "gefunden_ueber": "tmdb_id",
+      "tmdb_titel": "Bobo Siebenschläfer",
+      "tmdb_jahr": 2014,
+      "erwartet_titel": "Bobo Siebenschläfer",
+      "erwartet_jahr": 2014,
+      "bytes": 43287,
+      "geholt_am": "2026-11-30"
+    },
+    "serie-ein-fall-fuer-die-erdmaennchen": {
+      "datei": "covers/serie-ein-fall-fuer-die-erdmaennchen.jpg",
+      "art": "serie",
+      "titel": "Ein Fall für die Erdmännchen",
+      "tmdb_id": 91703,
+      "poster_path": "/zETuLXAQDJeAsQMlkH3Cosi4rwH.jpg",
+      "gefunden_ueber": "tmdb_id",
+      "tmdb_titel": "Ein Fall für die Erdmännchen",
+      "tmdb_jahr": 2017,
+      "erwartet_titel": "Ein Fall für die Erdmännchen",
+      "erwartet_jahr": 2017,
+      "bytes": 55820,
+      "geholt_am": "2026-11-30"
+    },
+    "serie-captain-tsubasa": {
+      "datei": "covers/serie-captain-tsubasa.jpg",
+      "art": "serie",
+      "titel": "Captain Tsubasa – Die tollen Fußballstars",
+      "tmdb_id": 25707,
+      "poster_path": "/4Nn2kFiEx3ANWOzEIY7frDStSYW.jpg",
+      "gefunden_ueber": "tmdb_id",
+      "tmdb_titel": "Die tollen Fußballstars",
+      "tmdb_jahr": 1983,
+      "erwartet_titel": "Captain Tsubasa – Die tollen Fußballstars",
+      "erwartet_jahr": 1983,
+      "bytes": 64699,
+      "geholt_am": "2026-11-30"
     }
   }
 }
