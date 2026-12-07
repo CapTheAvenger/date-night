@@ -1,6 +1,6 @@
 {
   "hinweis": "Poster von TMDb (themoviedb.org). Dieses Projekt ist privat und wird nicht von TMDb unterstuetzt oder zertifiziert.",
-  "stand": "2026-11-30",
+  "stand": "2026-12-07",
   "anzahl": 905,
   "cover": {
     "film-inception": {
@@ -18,14 +18,14 @@
       "art": "film",
       "titel": "Avengers: Endgame",
       "tmdb_id": 299534,
-      "poster_path": "/kXsysJ7PcKL64YcnEm5bQJhuwDt.jpg",
+      "poster_path": "/ibO8Pj0aA1nwj3Q9FMpMcYZkdCA.jpg",
       "gefunden_ueber": "tmdb_id",
       "tmdb_titel": "Avengers: Endgame",
       "tmdb_jahr": 2019,
       "erwartet_titel": "Avengers: Endgame",
       "erwartet_jahr": 2019,
-      "bytes": 76968,
-      "geholt_am": "2026-11-30"
+      "bytes": 74867,
+      "geholt_am": "2026-12-07"
     },
     "tt15239678": {
       "datei": "covers/tt15239678.jpg",
@@ -7856,14 +7856,14 @@
       "art": "serie",
       "titel": "Das Büro",
       "tmdb_id": 2316,
-      "poster_path": "/7DJKHzAi83BmQrWLrYYOqcoKfhR.jpg",
-      "gefunden_ueber": "imdb_id",
+      "poster_path": "/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg",
+      "gefunden_ueber": "tmdb_id",
       "tmdb_titel": "The Office",
       "tmdb_jahr": 2005,
       "erwartet_titel": "Das Büro",
       "erwartet_jahr": 2005,
-      "bytes": 54869,
-      "geholt_am": "2026-10-21"
+      "bytes": 47110,
+      "geholt_am": "2026-12-07"
     },
     "serie-30-rock": {
       "datei": "covers/serie-30-rock.jpg",
