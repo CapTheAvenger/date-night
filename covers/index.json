@@ -1,6 +1,6 @@
 {
   "hinweis": "Poster von TMDb (themoviedb.org). Dieses Projekt ist privat und wird nicht von TMDb unterstuetzt oder zertifiziert.",
-  "stand": "2026-12-07",
+  "stand": "2026-12-14",
   "anzahl": 905,
   "cover": {
     "film-inception": {
@@ -4692,14 +4692,14 @@
       "art": "film",
       "titel": "Blade Runner 2049",
       "tmdb_id": 335984,
-      "poster_path": "/xJBwhH1oquzufluJhcENpuHp0im.jpg",
+      "poster_path": "/u8oqDCy2AIPOAbUtqe0kA4dW581.jpg",
       "gefunden_ueber": "tmdb_id",
       "tmdb_titel": "Blade Runner 2049",
       "tmdb_jahr": 2017,
       "erwartet_titel": "Blade Runner 2049",
       "erwartet_jahr": 2017,
-      "bytes": 57994,
-      "geholt_am": "2026-11-16"
+      "bytes": 60353,
+      "geholt_am": "2026-12-14"
     },
     "tt5726616": {
       "datei": "covers/tt5726616.jpg",
@@ -11972,14 +11972,14 @@
       "art": "film",
       "titel": "Jumanji",
       "tmdb_id": 8844,
-      "poster_path": "/k3jzNw8McxnE3VNOjNq6dSzc4os.jpg",
+      "poster_path": "/l87SrnqOaPSecHBWZrWHHYVusZQ.jpg",
       "gefunden_ueber": "tmdb_id",
       "tmdb_titel": "Jumanji",
       "tmdb_jahr": 1995,
       "erwartet_titel": "Jumanji",
       "erwartet_jahr": 1995,
-      "bytes": 106869,
-      "geholt_am": "2026-11-30"
+      "bytes": 84804,
+      "geholt_am": "2026-12-14"
     },
     "tmp:ein-hund-namens-beethoven-1992": {
       "datei": "covers/tmp_ein-hund-namens-beethoven-1992.jpg",
